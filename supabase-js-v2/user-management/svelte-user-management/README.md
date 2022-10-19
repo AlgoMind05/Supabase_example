@@ -51,7 +51,7 @@ Create `.env.local` from the `.env.example` file and populate this file with you
 
 ### 5. Run the application
 
-Run the application: `npm run dev`. Open your browser to `https://localhost:3000/` and you are ready to go 🚀.
+Run the application: `npm run dev`. Open your browser to `https://localhost:5173/` and you are ready to go 🚀.
 
 ## Supabase details
 
